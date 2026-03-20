@@ -1,0 +1,3 @@
+SELECT COUNT(DISTINCT CALISAN_ID) AS TOPLAM_SATIS_SORUMLUSU
+FROM CALISANLAR
+WHERE POZISYON = 'Satýþ Sorumlusu'; -- Pozisyona göre filtreleme yapabilirsiniz.
